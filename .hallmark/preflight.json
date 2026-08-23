@@ -1,0 +1,9 @@
+{
+  "date": "2026-08-23",
+  "framework": "Vinext / Next.js 16",
+  "font_stack": "Geist + Geist Mono via next/font",
+  "palette": "starter only; replaced with Hallmark tokens",
+  "motion": "motion-cut; no animation library",
+  "spacing": "Hallmark 4pt scale",
+  "preserved": ["framework", "font loading", "Tailwind v4 entry"]
+}
